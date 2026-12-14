@@ -1,5 +1,3 @@
-### Hi, I'm Arron
-
 Senior software engineer focused on frontend and the web platform. I spent 20+ years at Microsoft building
 Internet Explorer and Microsoft Edge, and the engineering systems behind them, from Azure and Kusto data
 backends to React and TypeScript front ends. Along the way I represented Microsoft in the W3C CSS and HTML
