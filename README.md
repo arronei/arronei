@@ -6,12 +6,13 @@ Working Groups.
 **What I'm working on**
 
 - [vscode-syntax](https://github.com/arronei/vscode-syntax): keeps VS Code's HTML and CSS IntelliSense current
-  with the web specs, with a daily gap report, an interim extension, and fixes sent upstream.
+  with the web specs, with a daily gap report, the [Web Spec Additions](https://marketplace.visualstudio.com/items?itemName=arronei.web-spec-additions)
+  extension for interim fixes, and fixes sent upstream.
 - [CSS Additions](https://github.com/arronei/CSS-Additions) and [HTML Additions](https://github.com/arronei/HTML-Additions):
   exploratory proposals for new web features, each with a spec, polyfill, demo and tests.
 - [TabLocker](https://github.com/arronei/TabLocker): a Manifest V3 extension for Chrome, Edge and Firefox.
 - [Markdown Header Folding](https://github.com/arronei/vscode-markdown-header-folding): fold Markdown preview
-  sections in VS Code at every heading level.
+  sections in VS Code at every heading level. On the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=arronei.markdown-header-folding).
 
 **Standards**
 
